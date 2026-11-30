@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/RuhG2TE9YlVqgC4Px">
+<a href="https://share.google/f9Jxtde6ey38ssOvr">
   <img src="https://img.shields.io/badge/📥_ADD_TO_BROWSER-00A8E8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=007EA7" alt="Add to Browser" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/RuhG2TE9YlVqgC4Px">
+<a href="https://share.google/f9Jxtde6ey38ssOvr">
   <img src="https://img.shields.io/badge/🚀_QUICK_START-1B998B?style=for-the-badge&logo=rocket&logoColor=white&labelColor=10736A" alt="Quick Start" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/RuhG2TE9YlVqgC4Px">
+<a href="https://share.google/f9Jxtde6ey38ssOvr">
   <img src="https://img.shields.io/badge/📚_DOCS-0B3C5D?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=052437" alt="Docs" height="45"/>
 </a>
 
@@ -152,13 +152,13 @@ Found a bug? Have a feature idea? Want to contribute servers?
 
 <div align="center">
 
-<a href="https://share.google/RuhG2TE9YlVqgC4Px">
+<a href="https://share.google/f9Jxtde6ey38ssOvr">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/RuhG2TE9YlVqgC4Px">
+<a href="https://share.google/f9Jxtde6ey38ssOvr">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-ED217C?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/RuhG2TE9YlVqgC4Px">
+<a href="https://share.google/f9Jxtde6ey38ssOvr">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-1B998B?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
